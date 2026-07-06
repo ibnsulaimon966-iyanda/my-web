@@ -1,0 +1,56 @@
+.body {
+    background-color: rgb(244, 235, 244);
+
+}
+
+.header2 {
+    background-color: rgb(12, 12, 36);
+    color: white;
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    align-items: center;
+}
+
+.left-section {
+    display: flex;
+    font-family: Italiana, arial;
+    font-size: 25px;
+    padding-left: 12px;
+    font-style: italic;
+}
+
+.right-section {
+    width: 1fr;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.home {
+    margin: 6px;
+}
+
+.about,
+.project,
+.contact,
+.moon-shape {
+    margin: 6px;
+}
+
+.home:hover,
+.about:hover,
+.contact:hover,
+.project:hover {
+    text-decoration: underline purple;
+    cursor: pointer;
+}
